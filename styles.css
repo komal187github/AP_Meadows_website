@@ -12,8 +12,8 @@ body {
   scroll-behavior: smooth;
 }
 
-/* NAVBAR */
- .navbar {
+					/* NAVBAR */
+.navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -23,29 +23,40 @@ body {
   position: sticky;
   top: 0;
   z-index: 1000;
+  backdrop-filter: blur(10px);
 }
 
+/* LOGO */
 .logo {
-  font-size: 26px;
+  font-size: 24px;
   font-weight: bold;
 }
 
+/* NAV LINKS */
 .nav-links {
   list-style: none;
   display: flex;
   gap: 25px;
 }
 
+/* LINKS */
 .nav-links a {
   text-decoration: none;
   color: #fff;
   transition: 0.3s;
-  font-weight: 500;
 }
 
+/* HOVER */
 .nav-links a:hover {
-  color: #38bdf8;
+  color: #4db8ff;
 }
+
+/* ACTIVE DEFAULT */
+.nav-links a.active {
+  color: #4db8ff;
+  border-bottom: 2px solid #4db8ff;
+}
+
 
 /* MOBILE MENU */
 .menu-toggle {
